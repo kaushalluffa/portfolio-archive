@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://kaushalluffa.me/sitemap.xml
